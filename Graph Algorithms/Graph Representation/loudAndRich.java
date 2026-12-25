@@ -4,7 +4,7 @@ public class loudAndRich {
     public static int[] ans;
     public static List<List<Integer>> graph;
 
-    public static int[] loudAndRich(int[][] richer, int[] quiet) {
+    public static int[] landr(int[][] richer, int[] quiet) {
         int n = quiet.length;
         ans = new int[n];
         Arrays.fill(ans, -1);
@@ -34,5 +34,11 @@ public class loudAndRich {
                 ans[x] = temp;
         }
         return ans[x];
+    }
+
+    public static void main(String[] args) {
+        int[][] richer = { { 1, 0 }, { 2, 1 }, { 3, 1 }, { 3, 7 }, { 4, 3 }, { 5, 3 }, { 6, 3 } };
+        int[] quiet = { 3, 2, 5, 4, 6, 1, 7, 0 };
+        System.out.println(Arrays.toString(landr(richer, quiet)));
     }
 }
